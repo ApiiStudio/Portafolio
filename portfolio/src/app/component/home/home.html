@@ -1,0 +1,59 @@
+<div class="container page-container">
+    <div class="home-title">
+        <h1>Hi!</h1>
+        <h1>I'm <span class="wave">frontend</span></h1>
+        <h1>developer</h1>
+    </div>
+    <div class="text">
+        <p>
+            Soy desarrollador frontend y me apasiona crear experiencias digitales modernas,
+            fluidas y visualmente cuidadas. Busco que cada interfaz no solo funcione bien, sino que también se sienta agradable de usar.
+        </p>
+    </div>
+    <div>
+        <div class="d-flex gap-3 mt-3 buttons">
+            <div class="cv-dropdown-wrapper">
+                <button class="btn btn-primary btn-1" [class.open]="showCVDropdown" (click)="toggleCVDropdown()" type="button">
+                    <i class="fa-solid fa-download me-2"></i> Descargar CV
+                </button>
+                @if (showCVDropdown) {
+                <div class="cv-dropdown">
+                    <a href="/assets/cv/CV-Vicente-Sanchez-Calfual-2026.pdf" target="_blank"  class="cv-option">
+                        <span>Español</span>
+                    </a>
+                    <a href="/assets/cv/CV-Eng-Vicente-Sanchez-Calfual-2026.pdf" target="_blank" class="cv-option">
+                        <span>English</span>
+                    </a>
+                </div>
+                }
+            </div>
+            <button class="btn btn-2 copy-btn" [class.copied]="copied" (click)="copyEmail()" type="button">
+                @if (!copied) {
+                <span class="btn-content">
+                    <i class="fa-solid fa-envelope me-2"></i>
+                    Copiar email
+                </span>
+                } @else {
+                <span class="btn-content copied-content">
+                    <i class="fa-solid fa-check me-2"></i>
+                    Copiado
+                </span>
+                }
+            </button>
+            @if (showToast) {
+            <div class="copy-toast show">
+                <i class="fa-solid fa-clipboard me-2"></i>Copiado en el portapapeles
+            </div>
+            }
+        </div>
+    </div>
+    <div class="projects">
+        <div class="project-title" id="project">
+            <h1>Proyectos</h1>
+        </div>
+        <h3><span style="color: #E30613">Desarrollo</span> Web</h3>
+        <app-web></app-web>
+        <h3><span style="color: #E30613">Diseño</span> Grafico</h3>
+        <app-graphic></app-graphic>
+    </div>
+</div>

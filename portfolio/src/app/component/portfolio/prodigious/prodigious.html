@@ -1,0 +1,85 @@
+<div class="banner">
+    <img src="/assets/prodigious/banner.webp" alt="">
+</div>
+<div class="container page-container">
+
+    <!-- Intro -->
+    <h1>Prodigiouss</h1>
+    <p>Prodigiouss e-Sports es una identidad de deportes electrónicos con sede en Buenos Aires, Argentina.
+        Fundado en 2020 por 3 amigos apasionados por los videojuegos y la competencia, Prodigiouss
+        ha crecido hasta conventirse en una organización reconocida en la escena de los deportes electrónicos
+        en toda Latinoamérica. Principalmente enfocados en juegos como Valorant y League of Legends, fue creciendo
+        hasta incluir otros títulos populares como Fortnite, Call of Duty y más.
+        <br>
+        Prodigiouss no solo es un equipo competitivo, sino que también se dedica a fomentar una comunidad inclusiva
+        y apasionada de jugadores y fanáticos de los videojuegos en la región.
+        <br>
+        En marzo de 2023, el equipo se ve en la necesidad de renovar su imagen por su gran escalamiento,
+        por lo que me contactan para llevar a cabo el rediseño de su identidad visual.
+    </p>
+    <h3>Rediseño de la identidad visual</h3>
+    <p>El objetivo principal del rediseño era modernizar la imagen de la marca, haciéndola más atractiva
+        y relevante para su audiencia joven y dinámica. Se buscaba crear una identidad visual que reflejara
+        la energía, la competitividad y la pasión por los videojuegos que caracterizan a Prodigiouss.
+        <br>
+        El cliente buscaba seguir la misma línea gráfica que la anterior identidad, con un enfoque agresivo,
+        innovador y siguiendo las tendencias del momento.
+    </p>
+
+    <!-- Logotipos -->
+    <div class="logos">
+        <div class="logo-wrapper">
+            <div class="text"></div>
+            <p>Texto</p>
+        </div>
+        <div class="logo-wrapper">
+            <div class="mascot"></div>
+            <p>Mascot Logo</p>
+        </div>
+        <div class="logo-wrapper">
+            <div class="version"></div>
+            <p class="version-label">Versiones del Logo</p>
+        </div>
+    </div>
+
+    <!-- Paleta de Colores -->
+    <h3>Paleta de colores</h3>
+    <div class="colors">
+        <div class="color-wrapper">
+            <div class="white"></div>
+            <p>#ffffff</p>
+        </div>
+        <div class="color-wrapper">
+            <div class="yellow"></div>
+            <p>#ffd600</p>
+        </div>
+        <div class="color-wrapper">
+            <div class="black"></div>
+            <p>#000000</p>
+        </div>
+    </div>
+    <p>Se optó por un cambio leve en el color amarillo el cual se asocia con energía, optimismo, juventud y diversión,
+        elementos clave para conectar con audiencias jóvenes y dinámicas.
+        <br>
+        Su capacidad para llamar la atención lo convierte en una elección estratégica para destacar elementos visuales
+        y resaltar la identidad de la marca en un entorno competitivo.
+    </p>
+
+    <!-- Social Media -->
+    <h3>Social Media</h3>
+    <p>Lograr una identidad visual única y coherente en todas las plataformas digitales fue uno de los principales
+        objetivos del proyecto. Para ello se desarrolló un sistema gráfico basado en un estilo de branding esports
+        de alto contraste, con una estética cyber y grunge digital, adaptado a los distintos formatos de contenido
+        sin perder la esencia competitiva del equipo.
+    </p>
+    <div class="gallery">
+        @for (img of images; track img) {
+        <img [src]="img" (click)="open(img)" alt="project image" />
+        }
+    </div>
+    @if (selected) {
+    <div class="lightbox" (click)="close()">
+        <img [src]="selected" />
+    </div>
+    }
+</div>

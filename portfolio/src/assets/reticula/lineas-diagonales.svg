@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  id="Lineas_Diagonales"
+  data-name="Lineas Diagonales"
+  class="grid-layer grid-diagonal"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 7094.82 3243.05">
+
+  <rect
+    class="grid-line diagonal"
+    x="3380.3"
+    y="268.95"
+    width="347.62"
+    height="1"
+    transform="translate(1519.42 3195.94) rotate(-59.53)"
+    fill="#24ff18"/>
+</svg>

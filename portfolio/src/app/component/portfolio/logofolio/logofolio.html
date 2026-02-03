@@ -1,0 +1,51 @@
+<div class="container page-container">
+    <h1 class="title">
+        @for (char of titleChars; track $index; let i = $index) {
+        <span class="char-wrapper">
+            <span class="char" [style.animation-delay]="i * 0.05 + 's'">
+                {{ char }}
+            </span>
+        </span>
+        }
+    </h1>
+    <p>Una colección de logotipos y marcas diseñadas para diversos clientes y proyectos.
+        Estos logotipos abarcan una variedad de estilos y enfoques, desde diseños minimalistas
+        hasta conceptos más elaborados y detallados. Cada logotipo ha sido creado con el objetivo
+        de reflejar la identidad única de cada marca, transmitiendo sus valores y personalidad
+        a través de elementos visuales cuidadosamente seleccionados.
+    </p>
+    <section class="logos-section">
+        @for (logo of logos; track logo.title; let i = $index) {
+        <div class="logo-container" [class.reverse]="logo.layout === 'right'" [class.visible]="visibleLogos[i]" #logoBlock [attr.data-index]="i">
+            <div class="logo-info">
+                <h3>{{ logo.title }}</h3>
+                @for (p of logo.paragraphs; track p) {
+                <p>{{ p }}</p>
+                }
+                @if (logo.link) {
+                <a [href]="logo.link.url" target="_blank" rel="noopener noreferrer" class="logo-link">
+                    {{ logo.link.text }}
+                </a>
+                }
+                <div class="mockups">
+                    <img [src]="logo.mockups" [alt]="logo.title + ' mockups'">
+                </div>
+            </div>
+            <div class="logo-img">
+                <img [src]="logo.logo" [alt]="logo.title + ' logo'">
+            </div>
+        </div>
+        }
+    </section>
+    <section class="mini-gallery">
+        <h2>Proyectos personales</h2>
+        <div class="gallery-grid">
+            @for (item of personalLogos; track item.title) {
+            <div class="gallery-item">
+                <img [src]="item.image" [alt]="item.title">
+                <p>{{ item.title }}</p>
+            </div>
+            }
+        </div>
+    </section>
+</div>

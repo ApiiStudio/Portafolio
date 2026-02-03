@@ -1,0 +1,234 @@
+h1 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(56px, 8vw, 64px);
+    line-height: 1.2;
+    margin-top: 150px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 150px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+}
+
+.char-wrapper {
+    overflow: hidden;
+    display: inline-block;
+}
+
+.char {
+    display: inline-block;
+    transform: translateY(120%);
+    opacity: 0;
+    animation: rise 0.6s cubic-bezier(.2, .8, .2, 1) forwards;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* delay progresivo */
+.char:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.char:nth-child(2) {
+    animation-delay: 0.05s;
+}
+
+.char:nth-child(3) {
+    animation-delay: 0.1s;
+}
+
+.char:nth-child(4) {
+    animation-delay: 0.15s;
+}
+
+.char:nth-child(5) {
+    animation-delay: 0.2s;
+}
+
+.char:nth-child(6) {
+    animation-delay: 0.25s;
+}
+
+.char:nth-child(7) {
+    animation-delay: 0.3s;
+}
+
+.char:nth-child(8) {
+    animation-delay: 0.35s;
+}
+
+
+h3 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 28px;
+}
+
+/* Contenedor General */
+.logos-section {
+    margin-top: 100px;
+    margin-bottom: 150px;
+    width: 100%;
+}
+
+/* Bloques de proyectos */
+.logo-container {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-areas: "info logo";
+    margin-bottom: 120px;
+    align-items: center;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s cubic-bezier(.2,.8,.2,.1);
+}
+
+.logo-container.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 2da variante */
+.logo-container.reverse {
+    grid-template-columns: 40% 60%;
+    grid-template-areas: "logo info";
+}
+
+/* Descripcion */
+.logo-info {
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Logo */
+.logo-img {
+    grid-area: logo;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .3s ease;
+
+}
+
+.logo-img img {
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    transition: transform .3s ease;
+}
+
+.logo-img img:hover {
+    transform: scale(1.05);
+}
+
+/* Mockups */
+.mockups {
+    width: 100%;
+    max-height: 280px;
+    overflow: hidden;
+}
+
+.mockups img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Texto */
+.logo-info p {
+    font-family: 'Aeroport', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.mini-gallery {
+    margin: 150px 0;
+}
+
+.mini-gallery h2 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 36px;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    padding: 30px;
+    transition: transform .3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item p {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 16px;
+    opacity: .7;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .logo-container,
+    .logo-container.reverse {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "logo"
+            "info";
+        gap: 40px;
+    }
+
+    .logo-img img {
+        width: 50%;
+    }
+
+    .mockups {
+        max-height: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,36 @@
+.logo img {
+    height: 50px;
+}
+
+.navbar-nav {
+    font-family: 'Aeroport', sans-serif;
+    font-size: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: #333333;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #E30613;
+}
+
+.logo { display: flex; align-items: center; }
+
+/* Centrar el nav exactamente en el centro de la página */
+.header-container { position: relative; }
+
+.center-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* En dispositivos pequeños, revertir a flujo normal para que el collapse funcione bien */
+@media (max-width: 767.98px) {
+    .center-nav {
+        position: static;
+        transform: none;
+    }
+}
+

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  id="Lineas_Horizontales"
+  data-name="Lineas Horizontales"
+  class="grid-layer grid-horizontal"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 7094.82 3243.05">
+
+  <rect class="grid-line horizontal" x="3180.14" y="430.38" width="1208.5" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal" x="3543.85" y="286.38" width="783.37" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal" x="3543.85" y="313.76" width="783.37" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal" x="3543.85" y="263.15" width="783.37" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal" x="3543.85" y="236.15" width="783.37" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal" x="3180.14" y="119.15" width="1208.5" height="1" fill="#24ff18"/>
+  <rect class="grid-line horizontal strong" x="3130.53" y="46.62" width="1307.71" height="1" fill="#009fe3"/>
+  <rect class="grid-line horizontal strong" x="3130.53" y="502.5" width="1307.71" height="1" fill="#009fe3"/>
+</svg>

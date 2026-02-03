@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  id="Espacio_Seguro"
+  data-name="Espacio Seguro"
+  class="grid-layer grid-safe"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 7094.82 3243.05">
+
+  <g class="safe-icon" opacity=".5">
+    <polygon class="safe-shape" points="3177.4 142.67 3219.68 172.81 3177.4 172.81 3177.4 194.34 3249.88 194.34 3249.88 172.81 3177.4 121.15 3177.4 142.67" fill="#1d1d1b"/>
+    <polygon class="safe-shape accent" points="3237.77 121.15 3249.88 129.73 3249.88 151.28 3207.6 121.15 3237.77 121.15" fill="#e30613"/>
+  </g>
+
+  <g class="safe-icon" opacity=".5">
+    <polygon class="safe-shape" points="4392.55 408.56 4350.26 378.42 4392.55 378.42 4392.55 356.89 4320.06 356.89 4320.06 378.42 4392.55 430.08 4392.55 408.56" fill="#1d1d1b"/>
+    <polygon class="safe-shape accent" points="4332.18 430.08 4320.06 421.5 4320.06 399.95 4362.35 430.08 4332.18 430.08" fill="#e30613"/>
+  </g>
+
+  <g class="safe-icon" opacity=".5">
+    <polygon class="safe-shape" points="4268.57 503.17 4298.71 460.89 4298.71 503.17 4320.24 503.17 4320.24 430.69 4298.71 430.69 4247.04 503.17 4268.57 503.17" fill="#1d1d1b"/>
+    <polygon class="safe-shape accent" points="4247.04 442.8 4255.62 430.69 4277.18 430.69 4247.04 472.97 4247.04 442.8" fill="#e30613"/>
+  </g>
+
+  <g class="safe-icon" opacity=".5">
+    <polygon class="safe-shape" points="3300.96 47.14 3270.82 89.43 3270.82 47.14 3249.29 47.14 3249.29 119.63 3270.82 119.63 3322.49 47.14 3300.96 47.14" fill="#1d1d1b"/>
+    <polygon class="safe-shape accent" points="3322.49 107.52 3313.9 119.63 3292.35 119.63 3322.49 77.35 3322.49 107.52" fill="#e30613"/>
+  </g>
+</svg>
